@@ -23,7 +23,7 @@
 
    `self, coor`
 
-   `coor: (type:dict) = {r: (type:int), c: (type:int)}` // dict containing the row and column number
+   `coor (type:list) = [row(type:int), col(type:int)]` // list containing the row and column number
 
    ### Built-in functions:
 
