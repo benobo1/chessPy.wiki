@@ -21,9 +21,9 @@
 ## Piece
    ### Args
 
-   `self, coor`
+   self, ~~coor~~ pos
 
-   `coor (type:list) = [row(type:int), col(type:int)]` // list containing the row and column number
+   `pos (type:list) = [row(type:int), col(type:int)]` // list containing the row and column number
 
    ### Built-in functions:
 
