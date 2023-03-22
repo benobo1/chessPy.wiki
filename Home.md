@@ -2,11 +2,11 @@
 
 ## files:
 
-  [main.py](url)
-  [chessboard.py](url)
-  [pieces.py](url)
+  [main.py](https://github.com/benobo1/chessPy/wiki/main.py)
+  [chessboard.py](https://github.com/benobo1/chessPy/wiki/chessboard.py)
+  [pieces.py](https://github.com/benobo1/chessPy/wiki/pieces.py)
 
 
 ## Testfiles:
 
-  [chessboard.test.py](url)
+  [chessboard.test.py](https://github.com/benobo1/chessPy/wiki/chessboard.test.py)
