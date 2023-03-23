@@ -15,4 +15,4 @@
 
 ## Integration
 
-[HowTo](https://github.com/benobo1/chessPy/wiki/integration)
+[HowTo](https://github.com/benobo1/chessPy/wiki/Integration)
