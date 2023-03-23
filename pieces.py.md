@@ -2,29 +2,29 @@
 
 ## Objects:
 
-> _Piece_
+ _Piece_
 
-> _Pawn(Piece)_
+ _Pawn(Piece)_
 
-> _Knight(Piece)_
+ _Knight(Piece)_
 
-> _Bishop(Piece)_
+ _Bishop(Piece)_
 
-> _Rook(Piece)_
+ _Rook(Piece)_
 
-> _King(Piece)_
+ _King(Piece)_
 
-> _Queen(Piece)_
+ _Queen(Piece)_
 
 ***
 
 ## Piece
-> ### Args
+ ### Args
 
-> > self, ~~coor~~ pos
+ self, ~~coor~~ pos
 
-> > `pos (type:list) = [row(type:int), col(type:int)]` // list containing the row and column number
+  `pos (type:list) = [row(type:int), col(type:int)]` // list containing the row and column number
 
-> ### Built-in functions:
+ ### Built-in functions:
 
    `set_color(self)` // defines the color from the initial coordinates (coor)
